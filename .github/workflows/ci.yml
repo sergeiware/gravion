@@ -29,7 +29,9 @@ jobs:
       - name: Test
         run: uv run pytest -v
       - name: Build wheel and smoke-test installed entry point
+        shell: bash
         run: |
           uv build
-          uv run --no-project --with dist/gravion-*.whl -- gravion --version
-          uv run --no-project --with dist/gravion-*.whl -- gravion modules available --json
+          whl=(dist/gravion-*.whl)
+          uv run --no-project --with "${whl[0]}" -- gravion --version
+          uv run --no-project --with "${whl[0]}" -- gravion modules available --json
