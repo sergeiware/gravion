@@ -1,0 +1,22 @@
+# Official modules available through `gravion modules add <name>`.
+
+[modules.agent-wake]
+package = "agent-wake"
+min_version = "0.1.17"
+install_spec = "agent-wake>=0.1.17"
+description = "Route events to AI coding sessions and wake them"
+repository = "https://github.com/sergeiware/agent-wake"
+
+[modules.git-inbox]
+package = "git-inbox"
+min_version = "0.2.1"
+install_spec = "git-inbox>=0.2.1"
+description = "Messages between AI coding sessions carried by git refs"
+repository = "https://github.com/sergeiware/git-inbox"
+
+[modules.host-hygiene]
+package = "host-hygiene"
+min_version = "0.2.31"
+install_spec = "host-hygiene @ https://github.com/sergeiware/host-hygiene/releases/download/v0.2.31/host_hygiene-0.2.31-py3-none-any.whl"
+description = "Proof-gated cleanup of temp, scratch, test and cache residue"
+repository = "https://github.com/sergeiware/host-hygiene"
